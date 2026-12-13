@@ -43,6 +43,16 @@ I'm an entry-level software developer focused on building reliable backend appli
 | [Java Design Patterns](https://github.com/techpremkumar/Design-Patterns) | Hands-on examples covering design patterns and application architecture concepts. | Java, OOP, Design Patterns |
 | [Swiggy Landing Page](https://github.com/techpremkumar/swiggy-Landing-page) | Frontend landing-page recreation inspired by Swiggy. | HTML, CSS, JavaScript |
 
+## LeetCode
+
+I regularly practice data structures and algorithms to improve my problem-solving skills.
+
+[![LeetCode Stats](https://leetcode-stats-six.vercel.app/api?username=Premkumar1810&theme=light)](https://leetcode.com/u/Premkumar1810/)
+
+[![LeetCode Submission Graph](https://leetcode-stats-six.vercel.app/Premkumar1810/graph)](https://leetcode.com/u/Premkumar1810/)
+
+[View my LeetCode profile](https://leetcode.com/u/Premkumar1810/)
+
 ## Connect With Me
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/premkumarv93/)
